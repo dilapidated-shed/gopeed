@@ -3,7 +3,7 @@ name: test
 on:
   pull_request:
     branches:
-      - main
+      - gopeed
     paths:
       - "bind/**"
       - "cmd/**"
@@ -15,7 +15,7 @@ on:
       - "go.sum"
   push:
     branches:
-      - main
+      - gopeed
     paths:
       - "bind/**"
       - "cmd/**"

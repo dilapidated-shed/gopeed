@@ -3,7 +3,7 @@ name: android-headless-api
 on:
   pull_request:
     branches:
-      - main
+      - gopeed
     paths:
       - "cmd/**"
       - "pkg/**"
@@ -12,7 +12,7 @@ on:
       - ".github/workflows/android-headless.yml"
   push:
     branches:
-      - main
+      - gopeed
     paths:
       - "cmd/**"
       - "pkg/**"
@@ -107,7 +107,7 @@ jobs:
 
   publish:
     name: Publish exact Termux artifacts
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/gopeed'
     needs: build
     runs-on: ubuntu-latest
     permissions:
@@ -145,5 +145,5 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
             --title "Headless Termux REST service $short" \
-            --notes "Static ARMv7 and AArch64 Gopeed REST services built from exact main commit $GITHUB_SHA. QEMU /api/v1/info smoke passed in this workflow; physical Android/Termux execution remains separate." \
+            --notes "Static ARMv7 and AArch64 Gopeed REST services built from exact gopeed commit $GITHUB_SHA. QEMU /api/v1/info smoke passed in this workflow; physical Android/Termux execution remains separate." \
             --prerelease

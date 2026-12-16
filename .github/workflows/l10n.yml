@@ -3,7 +3,7 @@ name: l10n
 on:
   pull_request:
     branches:
-      - main
+      - gopeed
     paths:
       - "ui/flutter/lib/l10n/**"
       - "ui/flutter/l10n.yaml"
@@ -11,7 +11,7 @@ on:
       - ".github/workflows/l10n.yml"
   push:
     branches:
-      - main
+      - gopeed
     paths:
       - "ui/flutter/lib/l10n/**"
       - "ui/flutter/l10n.yaml"
